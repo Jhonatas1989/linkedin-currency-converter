@@ -1,0 +1,6 @@
+name = "claudecode"
+main = "src/index.ts"
+compatibility_date = "2025-03-12"
+
+[text_blobs]
+RATES_CSV = "data/exchange_rates_with_iso.csv"
